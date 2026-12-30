@@ -1,0 +1,18 @@
+{
+  "data_source": "sklearn_california_housing",
+  "n_train": 16512,
+  "n_test": 4128,
+  "best_model": "hist_gradient_boosting",
+  "models": {
+    "ridge_baseline": {
+      "mae": 0.4862,
+      "rmse": 0.6754,
+      "r2": 0.6519
+    },
+    "hist_gradient_boosting": {
+      "mae": 0.3129,
+      "rmse": 0.4698,
+      "r2": 0.8315
+    }
+  }
+}
